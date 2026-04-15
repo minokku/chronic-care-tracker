@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "611566506067",
+    "project_id": "chronic-care-tracker",
+    "storage_bucket": "chronic-care-tracker.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:611566506067:android:b7f93a2a6818a43d61f6a6",
+        "android_client_info": {
+          "package_name": "com.example.chronic_care_tracker"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCAeDOzEdXrkM-DnqLZKinetJhrmKKxPMU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

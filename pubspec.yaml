@@ -1,0 +1,53 @@
+name: chronic_care_tracker
+description: Cross-platform mobile app for tracking medication adherence and health metrics.
+publish_to: 'none'
+version: 5.2.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+
+  firebase_core: ^3.8.1
+  firebase_auth: ^5.4.1
+  cloud_firestore: ^5.6.1
+
+  flutter_riverpod: ^2.6.1
+  go_router: ^14.8.1
+
+  hive: ^2.2.3
+  hive_flutter: ^1.1.0
+  shared_preferences: ^2.3.4
+
+  flutter_local_notifications: ^18.0.1
+  local_auth: ^2.3.0
+  timezone: ^0.10.0
+
+  pdf: ^3.10.8
+  printing: ^5.12.0
+  share_plus: ^7.2.2
+  path_provider: ^2.1.4
+
+  fl_chart: ^0.70.2
+  percent_indicator: ^4.2.3
+  smooth_page_indicator: ^1.1.0
+  google_fonts: ^6.2.1
+  image_picker: ^1.0.7
+  health: ^13.3.1
+
+  uuid: ^4.5.1
+  intl: ^0.20.2
+  connectivity_plus: ^6.1.2
+  url_launcher: ^6.2.6
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+
+flutter:
+  uses-material-design: true
